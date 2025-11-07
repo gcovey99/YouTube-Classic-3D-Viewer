@@ -1,0 +1,52 @@
+#yt-red-overlay-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999999;
+}
+
+#yt-red-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 0, 0, 0.35);
+}
+
+#yt-red-fab {
+  position: fixed;
+  right: 16px;
+  bottom: 100px;
+  z-index: 1000000;
+  background: #ef4444;
+  color: #fff;
+  font: 13px/1 system-ui, sans-serif;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0,0,0,.35);
+}
+
+#yt-red-ui {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font: 12px/1.2 system-ui, sans-serif;
+  padding: 8px 10px;
+  border-radius: 10px;
+  pointer-events: auto;
+}
+#yt-red-ui input[type="range"] { width: 140px; }
+#yt-red-ui button {
+  background: #ef4444;
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#yt-red-ui button:hover { opacity: .9; }

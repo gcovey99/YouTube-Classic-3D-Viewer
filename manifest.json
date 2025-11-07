@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Classic 3D Viewer",
+  "version": "1.1.1",
+  "description": "Add a classic 3D Anaglyph effect for any YouTube video. Easily toggle between a 3D video and regular video with the click of a button. Make sure to wear your glasses.",
+  "icons": { "128": "icon128.png" },
+  "permissions": [],
+  "host_permissions": ["*://*.youtube.com/*", "*://youtu.be/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*", "*://youtu.be/*"],
+      "js": ["contentscript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_title": "YouTube Classic 3D Viewer" }
+}
